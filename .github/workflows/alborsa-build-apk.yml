@@ -1,0 +1,39 @@
+name: Alborsa - Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'alborsa-platform/frontend/**'
+      - '.github/workflows/alborsa-build-apk.yml'
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: '3.35.7'
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: alborsa-platform/frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --release --split-per-abi --no-tree-shake-icons
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alborsa-apk-${{ github.sha }}
+          path: alborsa-platform/frontend/build/app/outputs/flutter-apk/*.apk
+          if-no-files-found: error
+          retention-days: 14

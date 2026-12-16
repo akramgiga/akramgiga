@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Alborsa.Admin/Alborsa.Admin.csproj" />
+    <Project Path="src/Alborsa.Alerts/Alborsa.Alerts.csproj" />
+    <Project Path="src/Alborsa.Api/Alborsa.Api.csproj" />
+    <Project Path="src/Alborsa.Identity/Alborsa.Identity.csproj" />
+    <Project Path="src/Alborsa.MarketData/Alborsa.MarketData.csproj" />
+    <Project Path="src/Alborsa.News/Alborsa.News.csproj" />
+    <Project Path="src/Alborsa.Portfolios/Alborsa.Portfolios.csproj" />
+    <Project Path="src/Alborsa.SharedKernel/Alborsa.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Alborsa.ArchitectureTests/Alborsa.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>

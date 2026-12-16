@@ -1,0 +1,6 @@
+@Alborsa.Api_HostAddress = http://localhost:5243
+
+GET {{Alborsa.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

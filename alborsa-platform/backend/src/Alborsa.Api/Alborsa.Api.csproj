@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Alborsa.SharedKernel\Alborsa.SharedKernel.csproj" />
+    <ProjectReference Include="..\Alborsa.Identity\Alborsa.Identity.csproj" />
+    <ProjectReference Include="..\Alborsa.MarketData\Alborsa.MarketData.csproj" />
+    <ProjectReference Include="..\Alborsa.Portfolios\Alborsa.Portfolios.csproj" />
+    <ProjectReference Include="..\Alborsa.Alerts\Alborsa.Alerts.csproj" />
+    <ProjectReference Include="..\Alborsa.News\Alborsa.News.csproj" />
+    <ProjectReference Include="..\Alborsa.Admin\Alborsa.Admin.csproj" />
+  </ItemGroup>
+
+</Project>
